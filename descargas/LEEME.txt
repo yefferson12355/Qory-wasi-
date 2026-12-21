@@ -1,0 +1,6 @@
+Coloca aquí el archivo de la app con este nombre exacto:
+
+    qori-wasi.apk
+
+El botón "Descargar APK" de la página apunta a descargas/qori-wasi.apk.
+Si usas otro nombre, cámbialo en index.html (busca: descargas/qori-wasi.apk).
